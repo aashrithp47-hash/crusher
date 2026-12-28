@@ -1,0 +1,19 @@
+# 🛡️ PINEAPPLE MASTER SHIELD
+# This protects the launcher and local data from being deleted by sync.
+
+*.db
+*.sqlite
+*.sqlite-journal
+
+# 🛡️ SECRETS & CONFIGURATION
+.env
+
+# 📂 ASSETS
+node_modules/
+uploads/
+captures/
+
+# 🖥️ OS
+.DS_Store
+Thumbs.db
+*.log

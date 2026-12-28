@@ -1,0 +1,38 @@
+{
+  "name": "pineapple-crusher",
+  "version": "1.0.0",
+  "description": "Pineapple Crusher Management System - Offline-first ERP",
+  "main": "server.js",
+  "bin": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "pkg . --targets node18-win-x64 --output pineapple-erp.exe"
+  },
+  "pkg": {
+    "assets": [
+      "index.html"
+    ],
+    "targets": [
+      "node18-win-x64"
+    ]
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.103.3",
+    "axios": "^1.15.0",
+    "better-sqlite3": "^12.9.0",
+    "cors": "^2.8.6",
+    "digest-fetch": "^3.1.1",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "node-cron": "^4.2.1",
+    "serialport": "^13.0.0"
+  },
+  "devDependencies": {
+    "javascript-obfuscator": "^5.4.2",
+    "pkg": "^5.8.1"
+  }
+}
